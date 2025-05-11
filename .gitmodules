@@ -28,3 +28,4 @@
 [submodule "keyboards"]
 	path = keyboards
 	url = git@github.com:fsorodrigues/keyboards.git
+	branch = symbol-num-layers
